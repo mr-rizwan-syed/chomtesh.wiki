@@ -4,7 +4,6 @@
     <img src="https://i.imgur.com/Z9kuemb.png" width="200"> 
   </p>
 </div>
-<h4 align="center">Be sure to :star: this repo so you can keep up to date on any daily progress!</h4>
 <div align="center">
   
 [![Twitter Follow](https://img.shields.io/twitter/follow/ccostan?color=blue&amp;label=tweet&amp;logo=twitter&amp;style=for-the-badge)](https://twitter.com/_r12w4n)
