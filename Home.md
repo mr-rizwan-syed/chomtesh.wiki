@@ -1,4 +1,4 @@
-# CHOMTE.SH
+## CHOMTE.SH
 <div>
   <p align="center">
     <img src="https://i.imgur.com/Z9kuemb.png" width="200"> 
@@ -33,4 +33,5 @@ CHOMTE.SH has the following features:
 11. JavaScript Reon: Hardcoded credentials / Sensitive Keys / Passwords
 12. Customizable Flags: Tool arguments can be change by modifying flags.conf file 
 
+## MindMap
 ![chomtesh_MindMap](https://i.imgur.com/zO7MyLd.png)
