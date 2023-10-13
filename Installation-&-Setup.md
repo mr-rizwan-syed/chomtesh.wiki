@@ -17,3 +17,8 @@ Make sure you've updated the system
 ## Setup
 - CHOMTE.SH allows you to customize the tool flags by editing the `flags.conf` file.
 - Add API keys to subfinder ~/.config/subfinder/provider-config.yaml [Subfinder API Keys](https://github.com/projectdiscovery/subfinder#post-installation-instructions).
+- Internet Deep Recon - Shodan Recon Setup (You'll need Shodan API key for Shodan Module)
+   ```
+   cd chomtesh
+   echo 'SHODAN-API-KEY' > .token
+   ```
