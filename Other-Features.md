@@ -1,4 +1,5 @@
-## Horizontal Recon - To gather Root / TLD using crt.sh
+## Horizontal Domain Recon
+To gather Root / TLD using crt.sh
 ```
 cd chomtesh
 cp core/crt.sh .
